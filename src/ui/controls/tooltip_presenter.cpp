@@ -240,9 +240,8 @@ void TooltipPresenter::sync(
     });
   }
   if (!m_ready) {
-    if (file) {
-      m_anchor = anchor;
-    }
+    // File tooltips follow the pointer until they show; for controls this is a no-op.
+    m_anchor = anchor;
     return;
   }
   if (file) {
